@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 
-const root=path.join(path.dirname(fileURLToPath(import.meta.url)),'public');
+const root=path.join(path.dirname(fileURLToPath(import.meta.url)),'..','public');
 const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.svg':'image/svg+xml','.mp4':'video/mp4','.vtt':'text/vtt; charset=utf-8','.jpg':'image/jpeg'};
 
 http.createServer((req,res)=>{

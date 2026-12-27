@@ -9,7 +9,7 @@ The site is for education only. Always use a qualified electrician for electrica
 Requires Node.js 22 or later. No package installation is needed to run the site.
 
 ```bash
-npm start
+npm run dev
 ```
 
 Open http://127.0.0.1:8000.
