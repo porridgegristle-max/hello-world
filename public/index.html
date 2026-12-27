@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A colourful, illustrated guide to UK household electrical work, presented by one friendly bot. Educational information only: always use a qualified electrician.">
+  <meta name="theme-color" content="#252447">
+  <title>Bright Home | UK Home Electrical Guide</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="safety-bar" role="note">
+    <span class="warning-icon" aria-hidden="true">!</span>
+    <p><strong>Safety first:</strong> This site is for education only. Always use a <strong>qualified electrician</strong> for electrical work.</p>
+    <a href="#/safety">Safety advice</a>
+  </div>
+  <header class="site-header">
+    <a class="logo" href="#/" aria-label="Bright Home home"><span class="logo-mark" aria-hidden="true">ϟ</span>Bright Home</a>
+    <nav aria-label="Main navigation">
+      <a href="#/" data-nav="home">Lessons</a>
+      <a href="#/videos" data-nav="videos">Videos</a>
+      <a href="#/rules" data-nav="rules">UK rules</a>
+      <a href="#/quiz" data-nav="quiz">Quiz</a>
+      <a href="#/safety" data-nav="safety">Safety</a>
+    </nav>
+    <button class="ask-toggle" id="ask-toggle" aria-controls="assistant" aria-expanded="false">Ask Sparky</button>
+  </header>
+  <div class="layout">
+    <main id="main" tabindex="-1"><noscript><p>Please enable JavaScript to use Bright Home. Always use a qualified electrician for electrical work.</p></noscript></main>
+    <aside id="assistant" class="assistant" aria-label="Sparky, your guide">
+      <div class="assistant-head">
+        <div id="assistant-avatar"></div>
+        <div><h2>Sparky</h2><p>Your guide to every lesson</p></div>
+        <button id="close-assistant" class="icon-button" aria-label="Close chat">×</button>
+      </div>
+      <div id="messages" class="messages" role="log" aria-live="polite" aria-label="Conversation with Sparky"></div>
+      <div class="suggestions" id="suggestions" aria-label="Suggested questions"></div>
+      <form id="chat-form">
+        <label for="chat-input" class="sr-only">Ask Sparky a question</label>
+        <input id="chat-input" maxlength="500" autocomplete="off" placeholder="Ask Sparky anything about home electrics…">
+        <button type="submit" aria-label="Send question">➤</button>
+      </form>
+      <p class="bot-note">Sparky answers from this site's lessons and cannot inspect your home.</p>
+    </aside>
+  </div>
+  <footer class="site-footer">
+    <a class="logo" href="#/"><span class="logo-mark" aria-hidden="true">ϟ</span>Bright Home</a>
+    <p>An educational guide to household electricity in the United Kingdom. Diagrams are simplified illustrations, not wiring instructions.</p>
+    <p><strong>Always use a qualified electrician.</strong> Have your electrician check the current requirements for your home.</p>
+  </footer>
+</body>
+</html>
